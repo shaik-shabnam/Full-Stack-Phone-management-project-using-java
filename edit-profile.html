@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Mobile Details</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Phone Management</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="settings.html">Settings</a>
+            <a href="technologies.html">Technologies</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <h2>Edit Mobile Details</h2>
+
+        <!-- Form to edit mobile details -->
+        <form id="edit-mobile-form">
+            <label for="mobile-name">Mobile Name:</label>
+            <input type="text" id="mobile-name" name="mobile-name" required><br>
+
+            <label for="mobile-id">Mobile ID:</label>
+            <input type="text" id="mobile-id" name="mobile-id" required ><br>
+
+            <label for="mobile-color">Mobile Color:</label>
+            <input type="text" id="mobile-color" name="mobile-color" required><br>
+
+            <label for="mobile-storage">Storage:</label>
+            <input type="text" id="mobile-storage" name="mobile-storage" required><br>
+
+            <button type="submit">Save Changes</button>
+        </form>
+
+        <footer>
+            <p>&copy; 2024 Phone Management | All rights reserved</p>
+            <p>Follow us on <a href="#">Twitter</a>, <a href="#">Facebook</a>, <a href="#">Instagram</a></p>
+        </footer>
+    </main>
+
+    <script>
+        // Extract mobile ID from URL and populate the form
+        const urlParams = new URLSearchParams(window.location.search);
+        const mobileId = urlParams.get('id');
+        
+        // Here, you can populate the form with existing data based on the mobileId.
+        // For this example, I am using placeholder data.
+        if (mobileId === '12345') {
+            document.getElementById('mobile-name').value = 'iPhone 14';
+            document.getElementById('mobile-id').value = '12345';
+            document.getElementById('mobile-color').value = 'Black';
+            document.getElementById('mobile-storage').value = '128GB';
+        } else if (mobileId === '67890') {
+            document.getElementById('mobile-name').value = 'Samsung Galaxy S21';
+            document.getElementById('mobile-id').value = '67890';
+            document.getElementById('mobile-color').value = 'Blue';
+            document.getElementById('mobile-storage').value = '256GB';
+        }
+    </script>
+</body>
+</html>

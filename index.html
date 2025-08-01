@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Phone Management</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="settings.html">Settings</a>
+            <a href="technologies.html">Technologies</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <h2>Mobile Details</h2>
+        <div id="mobile-list">
+            <!-- Mobile details will go here -->
+            <div class="mobile-item" id="mobile-1">
+                <span>Mobile Name: iPhone 14</span><br>
+                <span>Mobile ID: 12345</span><br>
+                <span>Color: Black</span><br>
+                <span>Storage: 128GB</span><br>
+                <a href="edit-profile.html?id=12345" class="edit-btn">Edit</a>
+                <button onclick="deleteMobile('mobile-1')" class="delete-btn">Delete</button>
+            </div>
+
+            <div class="mobile-item" id="mobile-2">
+                <span>Mobile Name: Samsung Galaxy S21</span><br>
+                <span>Mobile ID: 67890</span><br>
+                <span>Color: Blue</span><br>
+                <span>Storage: 256GB</span><br>
+                <a href="edit-profile.html?id=67890" class="edit-btn">Edit</a>
+                <button onclick="deleteMobile('mobile-2')" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Phone Management | All rights reserved</p>
+            <div class="social-links">
+                <p>Follow us on</p>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // JavaScript function to delete a mobile entry
+        function deleteMobile(id) {
+            const mobileItem = document.getElementById(id);
+            mobileItem.remove();
+        }
+    </script>
+</body>
+</html>
